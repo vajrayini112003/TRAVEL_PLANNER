@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>My Itineraries</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <h1 class="logo">✈️ Travel Planner</h1>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="plan.html">Plan Trip</a></li>
+        <li><a href="itineraries.html" class="active">My Itineraries</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h2>My Itineraries</h2>
+    <div id="itinerary-list" class="card-grid"></div>
+  </main>
+
+  <!-- Modal -->
+  <div id="modal" class="modal" aria-hidden="true" role="dialog" aria-label="Trip details">
+    <div class="modal-content">
+      <button class="close" aria-label="Close modal">&times;</button>
+      <h3 id="modal-destination"></h3>
+      <p><strong>Dates:</strong> <span id="modal-dates"></span></p>
+      <p><strong>Budget:</strong> ₹<span id="modal-budget"></span></p>
+      <p><strong>Notes:</strong></p>
+      <p id="modal-notes"></p>
+    </div>
+  </div>
+
+  <footer>
+    <p>&copy; <span id="year"></span> Travel Planner</p>
+  </footer>
+
+  <script src="script.js"></script>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

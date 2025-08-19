@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Travel Planner - Home</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <h1 class="logo">✈️ Travel Planner</h1>
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="plan.html">Plan Trip</a></li>
+        <li><a href="itineraries.html">My Itineraries</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="banner" role="img" aria-label="Tropical beach with clear water and sky">
+    <div class="banner-overlay"></div>
+    <div class="banner-text">
+      <h2>Plan. Explore. Remember.</h2>
+      <p>Organize destinations, dates, budget, and notes — all in one simple travel dashboard.</p>
+      <div class="cta">
+        <a class="btn primary" href="plan.html">Start Planning</a>
+        <a class="btn ghost" href="itineraries.html">View Itineraries</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="features container">
+    <div class="feature-card">
+      <h3>📍 Save Trips</h3>
+      <p>Capture destination, dates, budget and personal notes with HTML5 validation.</p>
+    </div>
+    <div class="feature-card">
+      <h3>🗂️ Itinerary Cards</h3>
+      <p>See all trips in a clean card layout with quick actions.</p>
+    </div>
+    <div class="feature-card">
+      <h3>💾 Auto-Persist</h3>
+      <p>Your data is stored in your browser via <code>localStorage</code>.</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; <span id="year"></span> Travel Planner</p>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
